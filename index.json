@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Party Pack",
+    "author": "Coral Run",
+    "version": "1.0",
+    "description": "A giant rubber duck in a park downtown, a Bubble Blaster, and a Party app for your phone. Press X to get the blaster.",
+    "lang": "js",
+    "models": 2,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Party%20Pack.coralmod"
+  },
+  {
+    "name": "Police Radar",
+    "author": "Coral Run",
+    "version": "1.0",
+    "description": "A picture warns you when police get close, R opens a radar panel, and the number pad lets you hold items.",
+    "lang": "js",
+    "models": 0,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Police%20Radar.coralmod"
+  }
+]

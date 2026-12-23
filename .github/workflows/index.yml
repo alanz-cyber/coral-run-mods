@@ -1,0 +1,19 @@
+name: Update the mod list
+on:
+  push:
+    branches: [main]
+    paths: ["mods/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_index.py
+      - run: |
+          git config user.name "coral-bot"
+          git config user.email "coral-bot@users.noreply.github.com"
+          git add index.json
+          git diff --cached --quiet || (git commit -m "Update the mod list" && git push)
