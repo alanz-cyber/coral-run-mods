@@ -16,5 +16,14 @@
     "lang": "js",
     "models": 0,
     "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Police%20Radar.coralmod"
+  },
+  {
+    "name": "My Block Mod",
+    "author": "teee",
+    "version": "1.0",
+    "description": "Made with Coral Blocks",
+    "lang": "blocks",
+    "models": 0,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/gives%20you%20heart.coralmod"
   }
 ]
