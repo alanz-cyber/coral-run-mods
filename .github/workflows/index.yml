@@ -2,7 +2,7 @@ name: Update the mod list
 on:
   push:
     branches: [main]
-    paths: ["mods/**"]
+    paths: ["mods/**", "scripts/**"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name "coral-bot"
           git config user.email "coral-bot@users.noreply.github.com"
-          git add index.json
+          git add index.json pictures
           git diff --cached --quiet || (git commit -m "Update the mod list" && git push)

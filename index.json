@@ -2,28 +2,43 @@
   {
     "name": "Party Pack",
     "author": "Coral Run",
+    "kind": "mod",
+    "price": 0,
     "version": "1.0",
     "description": "A giant rubber duck in a park downtown, a Bubble Blaster, and a Party app for your phone. Press X to get the blaster.",
+    "size": 297438,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Party%20Pack.coralmod",
+    "date": "2026-12-30",
     "lang": "js",
     "models": 2,
-    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Party%20Pack.coralmod"
+    "featured": true,
+    "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/party-pack.jpg"
   },
   {
     "name": "Police Radar",
     "author": "Coral Run",
+    "kind": "mod",
+    "price": 0,
     "version": "1.0",
     "description": "A picture warns you when police get close, R opens a radar panel, and the number pad lets you hold items.",
+    "size": 69502,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Police%20Radar.coralmod",
+    "date": "2026-12-30",
     "lang": "js",
     "models": 0,
-    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/Police%20Radar.coralmod"
+    "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/police-radar.jpg"
   },
   {
     "name": "My Block Mod",
     "author": "teee",
+    "kind": "mod",
+    "price": 0,
     "version": "1.0",
     "description": "Made with Coral Blocks",
+    "size": 686,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/gives%20you%20heart.coralmod",
+    "date": "2026-12-30",
     "lang": "blocks",
-    "models": 0,
-    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/gives%20you%20heart.coralmod"
+    "models": 0
   }
 ]
