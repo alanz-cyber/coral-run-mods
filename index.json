@@ -29,6 +29,18 @@
     "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/police-radar.jpg"
   },
   {
+    "name": "The easy money mod",
+    "author": "teee",
+    "kind": "map",
+    "price": 1000,
+    "version": "1.0",
+    "description": "there is many people, money, signs, and cars",
+    "size": 66897,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/The%20easy%20money%20mod.coralmod",
+    "date": "2026-12-31",
+    "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/the-easy-money-mod.jpg"
+  },
+  {
     "name": "My Block Mod",
     "author": "teee",
     "kind": "mod",
