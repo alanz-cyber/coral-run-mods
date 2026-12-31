@@ -41,6 +41,18 @@
     "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/the-easy-money-mod.jpg"
   },
   {
+    "name": "give money",
+    "author": "teee",
+    "kind": "map",
+    "price": 200,
+    "version": "1.0",
+    "description": "you get many money",
+    "size": 94784,
+    "url": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/mods/give%20money.coralmod",
+    "date": "2026-12-31",
+    "picture": "https://raw.githubusercontent.com/alanz-cyber/coral-run-mods/main/pictures/give-money.jpg"
+  },
+  {
     "name": "My Block Mod",
     "author": "teee",
     "kind": "mod",
